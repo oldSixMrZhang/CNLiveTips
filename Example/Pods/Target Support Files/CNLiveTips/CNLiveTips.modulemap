@@ -1,0 +1,6 @@
+framework module CNLiveTips {
+  umbrella header "CNLiveTips-umbrella.h"
+
+  export *
+  module * { export * }
+}

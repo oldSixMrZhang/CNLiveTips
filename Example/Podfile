@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '9.0'
+
+target 'CNLiveTips_Example' do
+  pod 'CNLiveTips', :path => '../'
+   pod 'QMUIKit'
+
+  target 'CNLiveTips_Tests' do
+    inherit! :search_paths
+   pod 'QMUIKit'
+  end
+end
